@@ -1,0 +1,19 @@
+{
+  "ollama_host": "http://localhost:11433",
+  "embed_model": "nomic-embed-text",
+  "gen_model": "gemma3",
+  "qdrant_host": "localhost",
+  "qdrant_port": 6333,
+  "collection": "books",
+  "chunk_max_chars": 900,
+  "chunk_overlap_chars": 140,
+  "split_strategy": "regex",
+  "split_regex": "(?=\\b(فصل|ماده|تبصره)\\b)",
+  "use_hybrid": true,
+  "hybrid_alpha": 0.6,
+  "top_k": 6,
+  "top_n": 4,
+  "temperature": 0.0,
+  "max_new_tokens": 1000,
+  "stop": ["\n###", "\n## منابع"]
+}
